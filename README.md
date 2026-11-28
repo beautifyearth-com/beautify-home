@@ -17,9 +17,6 @@ Complete static site from Webflow export with dynamic featured artists section.
 - **Contact** (`contact-us.html`) - Contact form
 - **Services** (`services.html`) - Services overview
 - **Blog** (`blog/`) - 30+ blog posts including weekly Scooop
-- **Site Map** (`site-map.html`) - Easy navigation for testing
-
-👉 **Open `site-map.html` to see all pages**
 
 ## Local Development
 

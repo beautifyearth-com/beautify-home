@@ -1,1 +1,24 @@
 /schools  https://art.beautifyearth.com/schools  301
+
+# Test and old pages removed 2026-11-27. Only /testing-page had ever shown
+# in search; each one gets a permanent redirect to its live match.
+/testing-page           /            301
+/testing-page.html      /            301
+/test-newsletter        /            301
+/test-newsletter.html   /            301
+/index-alt              /            301
+/index-alt.html         /            301
+/index-clean            /            301
+/index-clean.html       /            301
+/old-index              /            301
+/old-index.html         /            301
+/OLD-index              /            301
+/OLD-index.html         /            301
+/old-contact-us         /contact-us  301
+/old-contact-us.html    /contact-us  301
+/OLD-contact-us         /contact-us  301
+/OLD-contact-us.html    /contact-us  301
+/site-map                         /   301
+/site-map.html                    /   301
+/blog/newsletter-template         /   301
+/blog/newsletter-template.html    /   301
